@@ -1,0 +1,21 @@
+name: Unpack website zip
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/unpack.yml]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "4059d890ad724e3616c63bed63097a1d732b4024bd7abe060b593d6f34ff1ad9  7thsenseseo-website.zip" | sha256sum -c
+          unzip -q -o 7thsenseseo-website.zip
+          rm 7thsenseseo-website.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add website files"
+          git push
