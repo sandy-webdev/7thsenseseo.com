@@ -1628,3 +1628,50 @@ h3 {
     scroll-behavior: auto !important;
   }
 }
+/* Keep the header contact buttons on one line at every desktop width. */
+@media (min-width: 901px) {
+  .main-nav .contact-buttons {
+    flex-wrap: nowrap;
+  }
+  .site-header .brand-name {
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .header-inner {
+    gap: 15px;
+  }
+  .main-nav {
+    gap: 13px;
+    font-size: 11px;
+  }
+  .services-toggle {
+    font-size: inherit;
+  }
+  .main-nav .button {
+    font-size: 11px;
+    padding: 12px;
+    gap: 8px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1040px) {
+  .main-nav {
+    gap: 10px;
+    font-size: 10px;
+  }
+  .main-nav .button {
+    font-size: 10px;
+    padding: 10px;
+  }
+  .main-nav .button > svg:last-child {
+    display: none;
+  }
+  .site-header .brand-name {
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+  .site-header .brand-logo {
+    width: 140px;
+  }
+}
