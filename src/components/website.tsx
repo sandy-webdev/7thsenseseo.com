@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import brandLogo from "@/assets/seventh-sense-logo.jpg.asset.json";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -213,7 +212,7 @@ export function Brand({ footer = false }: { footer?: boolean }) {
         <img
           ref={logoRef}
           className="brand-logo"
-          src={brandLogo.url}
+          src="/seventh-sense-logo.svg"
           alt="7th Sense SEO Services"
           width={800}
           height={267}
